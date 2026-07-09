@@ -1,6 +1,4 @@
-// Square Pattern, easy with numbers n = 4
 
-// Online C++ compiler to run C++ program online
 #include <iostream>
 using namespace std;
 
